@@ -1,5 +1,13 @@
-name, dept, rate, status
-Sarah Jenkins, Accounting, 28.50, Full-Time
-Marcus Vance, IT, 32.00, Full-Time
-Elana Rostova, Customer Support, 19.00, Part-Time
-David Chen, Warehouse, 21.59, Part-Time
+employee_id, name, dept, rate, status
+1001, Sarah Jenkins, Accounting, 28.50, Full-time
+1002, Marcus Vance, IT, 32.00, Full-time
+1003, Elana Rostova, Customer Support, 19.00, Part-time
+1004, David Chen, Warehouse, 21.59, Part-Time
+1005, Jennifer Davis, Restaurant, 16.75, Part-time
+1006, Robert Miller, Kitchen, 24.00, Full-time
+1007, Amanda Wilson, Bar, 20.50, Full-time
+1008, Michael Brown, Deli, 18.00, Full-time
+1009, Jessica Carter, Restaurant, 17.25, Part-time
+1010, Daniel Brooks, Kitchen, 21.50, Part-time
+1011, Nichole Bennett, Bar, 18.75, Part-time
+1012, Christopher Hayes, Deli, 19.50, Full-time
