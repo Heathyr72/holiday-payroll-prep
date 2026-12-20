@@ -1,0 +1,16 @@
+Food and Beverage Holiday Payroll
+
+1001 | Sarah Jenkins | Administration | Full-time | Hours: 8.0 | Holiday Pay: $456.00
+1002 | Marcus Vance | IT | Full-time | Hours: 2.0 | Holiday Pay: $128.00
+1003 | Elana Rostova | Administration | Part-time | Hours: 8.0 | Holiday Pay: $228.00
+1004 | David Chen | Kitchen | Part-time | Hours: 0.0 | Holiday Pay: $86.36
+1005 | Jennifer Davis | Restaurant | Part-time | Hours: 10.0 | Holiday Pay: $251.25
+1006 | Robert Miller | Kitchen | Full-time | Hours: 6.0 | Holiday Pay: $288.00
+1007 | Amanda Wilson | Bar | Full-time | Hours: 12.0 | Holiday Pay: $533.00
+1008 | Michael Brown | Deli | Full-time | Hours: 0.0 | Holiday Pay: $144.00
+1009 | Jessica Carter | Restaurant | Part-time | Hours: 8.0 | Holiday Pay: $207.00
+1010 | Daniel Brooks | Kitchen | Part-time | Hours: 8.0 | Holiday Pay: $258.00
+1011 | Nichole Bennett | Bar | Part-time | Hours: 4.0 | Holiday Pay: $112.50
+1012 | Christopher Hayes | Deli | Full-time | Hours: 0.0 | Holiday Pay: $156.00
+
+Total holiday pay: $2848.11
